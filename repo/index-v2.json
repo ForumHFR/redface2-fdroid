@@ -14,7 +14,7 @@
       }
     },
     "address": "https://forumhfr.github.io/redface2-fdroid/repo",
-    "timestamp": 1797804872000,
+    "timestamp": 1797806787000,
     "categories": {
       "Internet": {
         "name": {
@@ -243,13 +243,13 @@
     },
     "fr.forumhfr.redface2.dev": {
       "metadata": {
-        "added": 1797680404000,
+        "added": 1797695907000,
         "categories": [
           "Internet"
         ],
         "changelog": "https://github.com/ForumHFR/redface2/blob/main/app/CHANGELOG.md",
         "issueTracker": "https://github.com/ForumHFR/redface2/issues",
-        "lastUpdated": 1797804869000,
+        "lastUpdated": 1797806784000,
         "license": "GPL-3.0-only",
         "sourceCode": "https://github.com/ForumHFR/redface2",
         "webSite": "https://github.com/ForumHFR/redface2",
@@ -266,6 +266,44 @@
         "preferredSigner": "584a3389e28a06be4680b34293b75e6f16da1987c373c19e2c2e4b854ce4849a"
       },
       "versions": {
+        "0ea420e0fb8e85033a0165f791732881c1d9109b5d4287eaeee68e580a13ec1b": {
+          "added": 1797806784000,
+          "file": {
+            "name": "/redface2-fdroid-dev-v423-f9f34534.apk",
+            "sha256": "0ea420e0fb8e85033a0165f791732881c1d9109b5d4287eaeee68e580a13ec1b",
+            "size": 44880742
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.76.10-dev.423",
+            "versionCode": 423,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "584a3389e28a06be4680b34293b75e6f16da1987c373c19e2c2e4b854ce4849a"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "fr.forumhfr.redface2.dev.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              }
+            ]
+          }
+        },
         "0246f9b3b56201c19df90b6463256af1b2a3af9fb4680148c1553e208edb425e": {
           "added": 1797804869000,
           "file": {
@@ -396,44 +434,6 @@
             ],
             "versionName": "0.76.6-dev.419",
             "versionCode": 419,
-            "usesSdk": {
-              "minSdkVersion": 29,
-              "targetSdkVersion": 36
-            },
-            "signer": {
-              "sha256": [
-                "584a3389e28a06be4680b34293b75e6f16da1987c373c19e2c2e4b854ce4849a"
-              ]
-            },
-            "usesPermission": [
-              {
-                "name": "android.permission.ACCESS_NETWORK_STATE"
-              },
-              {
-                "name": "fr.forumhfr.redface2.dev.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-              },
-              {
-                "name": "android.permission.INTERNET"
-              }
-            ]
-          }
-        },
-        "cf7f8f5f93808cd79724af9f305fbae6510d2e303b97376569407e657eab0123": {
-          "added": 1797695907000,
-          "file": {
-            "name": "/redface2-fdroid-dev-v418-c8378a8a.apk",
-            "sha256": "cf7f8f5f93808cd79724af9f305fbae6510d2e303b97376569407e657eab0123",
-            "size": 44813010
-          },
-          "manifest": {
-            "nativecode": [
-              "arm64-v8a",
-              "armeabi-v7a",
-              "x86",
-              "x86_64"
-            ],
-            "versionName": "0.76.5-dev.418",
-            "versionCode": 418,
             "usesSdk": {
               "minSdkVersion": 29,
               "targetSdkVersion": 36
