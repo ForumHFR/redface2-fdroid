@@ -8,16 +8,16 @@
     "--pretty"
   ],
   "disabled": [],
-  "endTimestamp": 1798134650101,
+  "endTimestamp": 1798135636399,
   "failedBuilds": {},
   "fdroiddata": {
-    "commitId": "d418a476897d8abc1f0ad90379e49c8f68edf25e",
+    "commitId": "cbe28358ad87b47b61b9fd556ecc6b53af072e85",
     "isDirty": false,
     "modifiedFiles": [],
     "untrackedFiles": [
       "config.yml",
       "fdroid.keystore",
-      "repo/redface2-fdroid-dev-v434-22cbf45d.apk"
+      "repo/redface2-fdroid-beta-v435-8e35f4f5.apk"
     ]
   },
   "jarsigner": "/usr/lib/jvm/java-25-openjdk-amd64/bin/jarsigner",
@@ -35,17 +35,17 @@
     "fr.forumhfr.redface2.dev"
   ],
   "stages": {
-    "archive_old_apks archive": 1798134644623,
-    "delete_disabled_builds": 1798134639253,
-    "index.make archive": 1798134644624,
-    "index.make repo": 1798134647672,
-    "prepare_apps archive": 1798134644624,
-    "prepare_apps repo": 1798134647671,
-    "process_apks": 1798134639259,
-    "read_added_date_from_all_apks": 1798134644622,
-    "remove_apks": 1798134644621,
-    "scan_repo_files": 1798134644620
+    "archive_old_apks archive": 1798135629710,
+    "delete_disabled_builds": 1798135622850,
+    "index.make archive": 1798135629711,
+    "index.make repo": 1798135633264,
+    "prepare_apps archive": 1798135629711,
+    "prepare_apps repo": 1798135633263,
+    "process_apks": 1798135622850,
+    "read_added_date_from_all_apks": 1798135629710,
+    "remove_apks": 1798135629708,
+    "scan_repo_files": 1798135629707
   },
-  "startTimestamp": 1798134638000,
+  "startTimestamp": 1798135622000,
   "subcommand": "update"
 }
