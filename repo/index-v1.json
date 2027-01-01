@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1798834914000,
+    "timestamp": 1798839982000,
     "version": 20002,
     "name": "Redface 2 F-Droid repository",
     "icon": "icon.png",
@@ -18,7 +18,7 @@
         "Internet"
       ],
       "changelog": "https://github.com/ForumHFR/redface2/blob/main/app/CHANGELOG.md",
-      "suggestedVersionCode": "454",
+      "suggestedVersionCode": "455",
       "description": "Redface 2 est un client Android natif pour forum.hardware.fr,\n\u00e9crit en Kotlin avec Jetpack Compose. Lecture des topics,\n\u00e9criture (reply, quote, \u00e9dition), recherche, drapeaux.\nCon\u00e7u pour remplacer l'app Redface historique sans d\u00e9pendance\nFirebase ni Play Services. Canal dev : builds bleeding-edge, instables.",
       "issueTracker": "https://github.com/ForumHFR/redface2/issues",
       "license": "GPL-3.0-only",
@@ -26,9 +26,9 @@
       "sourceCode": "https://github.com/ForumHFR/redface2",
       "summary": "Client Android moderne du forum hardware.fr",
       "webSite": "https://github.com/ForumHFR/redface2",
-      "added": 1798627119000,
+      "added": 1798677341000,
       "packageName": "fr.forumhfr.redface2.dev",
-      "lastUpdated": 1798834911000
+      "lastUpdated": 1798839979000
     },
     {
       "authorName": "ForumHFR",
@@ -224,6 +224,40 @@
     ],
     "fr.forumhfr.redface2.dev": [
       {
+        "added": 1798839979000,
+        "apkName": "redface2-fdroid-dev-v455-cc64a38c.apk",
+        "hash": "1a84c19c6384eeef4c2ab35ae7e3329ebdb022302b6fbf9d1ccbf8747015f522",
+        "hashType": "sha256",
+        "minSdkVersion": 29,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "fr.forumhfr.redface2.dev",
+        "sig": "c36b0d8cb6d5fe8a493ad8cc6adba68a",
+        "signer": "584a3389e28a06be4680b34293b75e6f16da1987c373c19e2c2e4b854ce4849a",
+        "size": 46350610,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "fr.forumhfr.redface2.dev.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ]
+        ],
+        "versionCode": 455,
+        "versionName": "0.78.7-dev.455"
+      },
+      {
         "added": 1798834911000,
         "apkName": "redface2-fdroid-dev-v454-123a10f5.apk",
         "hash": "531c2a49e1786d6917fac02d820cfea860dc98812f43c4a2bfb5aefed28d7dfe",
@@ -358,40 +392,6 @@
         ],
         "versionCode": 450,
         "versionName": "0.78.3-dev.450"
-      },
-      {
-        "added": 1798677341000,
-        "apkName": "redface2-fdroid-dev-v449-b8634616.apk",
-        "hash": "a14f18512bf7e3ae4660c2e1d1b2c8077ed198b797cfa3295494cba340bfaca0",
-        "hashType": "sha256",
-        "minSdkVersion": 29,
-        "nativecode": [
-          "arm64-v8a",
-          "armeabi-v7a",
-          "x86",
-          "x86_64"
-        ],
-        "packageName": "fr.forumhfr.redface2.dev",
-        "sig": "c36b0d8cb6d5fe8a493ad8cc6adba68a",
-        "signer": "584a3389e28a06be4680b34293b75e6f16da1987c373c19e2c2e4b854ce4849a",
-        "size": 46278466,
-        "targetSdkVersion": 36,
-        "uses-permission": [
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "fr.forumhfr.redface2.dev.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ],
-          [
-            "android.permission.INTERNET",
-            null
-          ]
-        ],
-        "versionCode": 449,
-        "versionName": "0.78.2-dev.449"
       }
     ]
   }
