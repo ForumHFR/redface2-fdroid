@@ -9,12 +9,12 @@
     "icon": {
       "en-US": {
         "name": "/icons/icon.png",
-        "sha256": "9d31e644b3a749a90c045562748fbd4466ac63e59a2d4766fa03086534a8f32e",
-        "size": 849
+        "sha256": "c1b8dfaa0d048092943bbab68805fa1eaf161a5fe079c16aaaece780e026e667",
+        "size": 888
       }
     },
     "address": "https://forumhfr.github.io/redface2-fdroid/repo",
-    "timestamp": 1798881229000,
+    "timestamp": 1798887801000,
     "categories": {
       "Internet": {
         "name": {
@@ -243,13 +243,13 @@
     },
     "fr.forumhfr.redface2.dev": {
       "metadata": {
-        "added": 1798703924000,
+        "added": 1798738237000,
         "categories": [
           "Internet"
         ],
         "changelog": "https://github.com/ForumHFR/redface2/blob/main/app/CHANGELOG.md",
         "issueTracker": "https://github.com/ForumHFR/redface2/issues",
-        "lastUpdated": 1798881224000,
+        "lastUpdated": 1798887797000,
         "license": "GPL-3.0-only",
         "sourceCode": "https://github.com/ForumHFR/redface2",
         "webSite": "https://github.com/ForumHFR/redface2",
@@ -266,6 +266,44 @@
         "preferredSigner": "584a3389e28a06be4680b34293b75e6f16da1987c373c19e2c2e4b854ce4849a"
       },
       "versions": {
+        "1570dff50d94aa95b38fce74c1991333d7372d0f5d38aff8afa81a1f7ef3ca93": {
+          "added": 1798887797000,
+          "file": {
+            "name": "/redface2-fdroid-dev-v457-d1fe9ac7.apk",
+            "sha256": "1570dff50d94aa95b38fce74c1991333d7372d0f5d38aff8afa81a1f7ef3ca93",
+            "size": 46454846
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.78.9-dev.457",
+            "versionCode": 457,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "584a3389e28a06be4680b34293b75e6f16da1987c373c19e2c2e4b854ce4849a"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "fr.forumhfr.redface2.dev.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              }
+            ]
+          }
+        },
         "e3153ceb4004eca1409bd01f64907c00f1652364d58ee29f858abd61ba464e67": {
           "added": 1798881224000,
           "file": {
@@ -396,44 +434,6 @@
             ],
             "versionName": "0.78.5-dev.453",
             "versionCode": 453,
-            "usesSdk": {
-              "minSdkVersion": 29,
-              "targetSdkVersion": 36
-            },
-            "signer": {
-              "sha256": [
-                "584a3389e28a06be4680b34293b75e6f16da1987c373c19e2c2e4b854ce4849a"
-              ]
-            },
-            "usesPermission": [
-              {
-                "name": "android.permission.ACCESS_NETWORK_STATE"
-              },
-              {
-                "name": "fr.forumhfr.redface2.dev.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-              },
-              {
-                "name": "android.permission.INTERNET"
-              }
-            ]
-          }
-        },
-        "69e8a99f42d1f19ec3d4aa0b97655235a9486b4b68eb8b8d42d35bb031877f8c": {
-          "added": 1798738237000,
-          "file": {
-            "name": "/redface2-fdroid-dev-v452-36e1aba5.apk",
-            "sha256": "69e8a99f42d1f19ec3d4aa0b97655235a9486b4b68eb8b8d42d35bb031877f8c",
-            "size": 46294850
-          },
-          "manifest": {
-            "nativecode": [
-              "arm64-v8a",
-              "armeabi-v7a",
-              "x86",
-              "x86_64"
-            ],
-            "versionName": "0.78.4-dev.452",
-            "versionCode": 452,
             "usesSdk": {
               "minSdkVersion": 29,
               "targetSdkVersion": 36
